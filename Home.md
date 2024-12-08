@@ -16,17 +16,6 @@ Our vision is to revolutionize the way people access outdoor adventures by bridg
 
 ---
 
-## **What You'll Find in This Wiki**
-- **[Roadmap](Roadmap):** Detailed development phases, timelines, and goals.
-- **[Features Overview](Features):** A breakdown of the core and advanced features we are building.  
-- **[Technology Stack](Tech-Stack):** Insight into the tools and frameworks powering NautiTrail.
-- **[MVP Details](MVP):** Learn what features will be available in our Minimum Viable Product.
-- **[Database Schema](Database-Schema):** An outline of how our data is organized.  
-- **[Partnerships and Collaborations](Partnerships):** See who we’re teaming up with to bring NautiTrail to life.
-- **[How to Contribute](Contribute):** Information for developers, designers, and others interested in helping.
-
----
-
 ## **Get Involved**
 We’re building something amazing, and we want you to be a part of it! Whether you’re here to collaborate, contribute, or follow our journey, your support matters. Check out the [Contribute](Contribute) page to see how you can get involved.
 
