@@ -9,7 +9,7 @@ Welcome to the NautiTrail documentation! Use the links below to navigate:
 - [💻 Tech Stack](Tech-Stack)
 - [🚀 MVP Details](MVP)
 - [🤝 Partnerships](Partnerships)
-- [🛠️ Contribute](Contribute)
+- [🛠️ Community Ideas](Community Ideas)
 
 ### Stay Connected
 - [Issues](../../issues)
