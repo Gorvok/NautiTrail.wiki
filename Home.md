@@ -17,7 +17,7 @@ Our vision is to revolutionize the way people access outdoor adventures by bridg
 ---
 
 ## **Get Involved**
-We’re building something amazing, and we want you to be a part of it! Whether you’re here to collaborate, contribute, or follow our journey, your support matters. Check out the [Contribute](Contribute) page to see how you can get involved.
+We’re building something amazing, and we want you to be a part of it! Whether you’re here to collaborate, contribute, or follow our journey, your support matters.
 
 If you have any questions, ideas, or feedback, feel free to reach out to us via email until we get the others setup.
 
