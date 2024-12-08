@@ -3,6 +3,7 @@ Welcome to the NautiTrail documentation! Use the links below to navigate:
 
 ### Quick Links
 - [🏠 Home](Home)
+- [👋 Welcome](Welcome)
 - [📅 Roadmap](Roadmap)
 - [✨ Features](Features)
 - [💻 Tech Stack](Tech-Stack)
